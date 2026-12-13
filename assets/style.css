@@ -63,6 +63,7 @@ h1 .jp{color:var(--red)}
 .btn.ghost{border:1.5px solid var(--violet-line);color:var(--indigo);background:var(--surface)}
 .btn.soon{background:var(--ink);color:var(--surface);cursor:default}
 .btn.soon small{display:block;font-weight:400;font-size:12px;opacity:.8}
+.btn.play small{display:block;font-weight:400;font-size:12px;opacity:.8}
 @media (prefers-color-scheme:dark){.btn.primary,.btn.primary:hover,.btn.soon{color:#15162a}}
 .phones{position:relative;min-height:520px}
 .phone{position:absolute;width:min(260px,46%);border-radius:34px;border:9px solid #23272e;background:#23272e;overflow:hidden;box-shadow:var(--shadow)}
